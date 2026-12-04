@@ -1,11 +1,7 @@
-<h2 align="center">🚗 Beep Beep - IF | Carona Universitária</h2>
+<h1 align="center">🚗 Beep Beep - IF | Carona Universitária</h1>
 
 <p align="center">
-  <img
-    src="assets/equipe/Logo%20Beep%20Beep.jpg"
-    width="260"
-    alt="Logo Beep Beep - IF"
-  />
+  <img src="assets/equipe/Logo%20Beep%20Beep.jpg" width="260" alt="Logo Beep Beep - IF">
 </p>
 
 <p align="center">
@@ -13,218 +9,136 @@
 </p>
 
 <p align="center">
-<h2 align="center"><img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-yellow?style=for-the-badge" alt="Status"></h2>
+  <img src="https://img.shields.io/badge/STATUS-CONCLU%C3%8DDO-brightgreen?style=for-the-badge" alt="Status: concluído">
+</p>
 
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/React-Biblioteca-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"> <img src="https://img.shields.io/badge/SQLite3-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite3">
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/React-Biblioteca-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/SQLite3-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite3">
 </p>
 
 ---
 
-<h2 align="center">📑 Índice</h2>
+## 📑 Índice
 
 - [Descrição do Projeto](#-descrição-do-projeto)
 - [Status do Projeto](#-status-do-projeto)
 - [Funcionalidades](#-funcionalidades-do-projeto)
-- [Demonstração da Aplicação](#-demonstração-da-aplicação)
-- [Acesso ao Projeto](#-acesso-ao-projeto)
-- [Como executar o projeto](#-como-executar-o-projeto)
+- [Instalação e Execução](#-instalação-e-execução)
 - [Modelagem do Sistema](#-modelagem-do-sistema)
 - [Tecnologias Utilizadas](#-tecnologias-utilizadas)
-- [Pessoas Contribuidoras](#-pessoas-contribuidoras)
-- [Pessoas Desenvolvedoras](#-pessoas-desenvolvedoras)
+- [Equipe de Desenvolvimento](#-equipe-de-desenvolvimento)
 - [Licença](#-licença)
 
 ---
 
-<h2 align="center">📖 Descrição do Projeto</h2>
+## 📖 Descrição do Projeto
 
-O **Beep Beep - IF** é um sistema de caronas universitárias desenvolvido com o objetivo de facilitar a mobilidade dos estudantes, conectando pessoas que precisam de transporte com motoristas que possuem vagas disponíveis em seus veículos.
+O **Beep Beep - IF** é um sistema de caronas universitárias criado para facilitar a mobilidade dos estudantes, conectando quem precisa de transporte a motoristas com vagas disponíveis em seus veículos.
 
-A plataforma busca proporcionar uma maneira organizada de oferecer e solicitar caronas, permitindo que os estudantes encontrem viagens de acordo com a origem, destino, dia e horário desejados.
+A plataforma organiza a oferta e a solicitação de caronas, permitindo encontrar viagens por **origem, destino, dia e horário**. Também contempla o gerenciamento de usuários, veículos, rotas e solicitações, além da avaliação das viagens realizadas.
 
-O sistema também contempla o gerenciamento de usuários, veículos, rotas e solicitações de carona, além da possibilidade de avaliação das viagens realizadas.
-
-Dessa forma, o Beep Beep busca incentivar o compartilhamento de transporte no ambiente universitário, promovendo praticidade, economia e colaboração entre os estudantes.
+Com isso, o Beep Beep incentiva o compartilhamento de transporte no ambiente universitário, promovendo **praticidade, economia e colaboração**.
 
 ---
 
-<h2 align="center">🚧 Status do Projeto</h2>
+## ✅ Status do Projeto
 
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-yellow?style=for-the-badge" alt="Em desenvolvimento">
-</p>
-
-<p align="center">
-  O projeto encontra-se em desenvolvimento.
-</p>
-
-As funcionalidades apresentadas neste documento são baseadas nos requisitos e diagramas de modelagem do sistema, podendo sofrer alterações durante a implementação.
+**Projeto concluído.**
 
 ---
 
-<h2 align="center">🔨 Funcionalidades do Projeto</h2>
+## 🔨 Funcionalidades do Projeto
 
-As funcionalidades previstas para o sistema estão organizadas de acordo com os perfis de usuários.
+As funcionalidades estão organizadas por perfil de usuário.
 
-<h3>👤 Usuário</h3>
+### 👤 Usuário
 
-- Cadastro utilizando e-mail institucional.
+- Cadastro com e-mail institucional.
 - Autenticação no sistema.
 - Gerenciamento de informações pessoais.
 
-<h3>🚶 Passageiro</h3>
+### 🚶 Passageiro
 
 - Buscar caronas disponíveis.
 - Filtrar viagens por origem, horário e dia.
-- Solicitar caronas.
+- Solicitar caronas e acompanhar as solicitações.
 - Consultar viagens.
-- Acompanhar solicitações.
-- Avaliar viagens realizadas.
-- Enviar notas e comentários.
+- Avaliar viagens realizadas com notas e comentários.
 
-<h3>🚗 Motorista</h3>
+### 🚗 Motorista
 
 - Cadastrar e gerenciar veículos.
-- Publicar viagens.
-- Definir dias recorrentes.
+- Publicar viagens e definir dias recorrentes.
 - Gerenciar rotas.
-- Aceitar solicitações de carona.
-- Recusar solicitações de carona.
+- Aceitar ou recusar solicitações de carona.
 - Atualizar a quantidade de vagas disponíveis.
 
-<h3>⚙️ Administrador</h3>
+### 🔐 Administrador
 
 - Autenticar-se no sistema.
 - Manter e gerenciar usuários.
 
-> **Observação:** as funcionalidades listadas representam os requisitos identificados na modelagem e não garantem que todas já estejam implementadas.
-
 ---
 
-<h2 align="center">🖥️ Demonstração da Aplicação</h2>
+## 🚀 Instalação e Execução
 
-Nesta seção serão disponibilizadas capturas de tela e demonstrações das funcionalidades do sistema.
+### Pré-requisitos
 
-As imagens serão adicionadas conforme o desenvolvimento da interface.
+- Computador com Windows (para executar os arquivos `.bat`);
+- [Node.js](https://nodejs.org/) instalado;
+- Conexão com a internet para baixar as dependências.
 
-**Exemplos de telas que poderão ser apresentados:**
+### Passo a passo
 
-- Tela de login e cadastro;
-- Tela de busca de caronas;
-- Tela de publicação de viagens;
-- Tela de solicitações;
-- Tela de avaliação de viagens.
+**1. Baixe a pasta do projeto**
 
----
+Acesse o [repositório no GitHub](https://github.com/micoliveira/Peep-Beep), clique em **Code → Download ZIP** e extraia o arquivo no seu computador.
 
-<h2 align="center">📁 Acesso ao Projeto</h2>
-
-<p align="center">
-  O código-fonte do projeto está disponível no GitHub.
-</p>
-
-<p align="center">
-  <a href="https://github.com/micoliveira/Peep-Beep">
-    <img src="https://img.shields.io/badge/GitHub-Repositório-181717?style=for-the-badge&logo=github" alt="Repositório GitHub">
-  </a>
-</p>
-
-Para clonar o repositório, utilize:
+Se preferir usar o Git:
 
 ```bash
 git clone https://github.com/micoliveira/Peep-Beep.git
 ```
 
-Entre na pasta do projeto:
+**2. Instale as dependências**
 
-```bash
-cd Peep-Beep
-```
+Abra a pasta do projeto, dê um duplo clique no arquivo `.bat` de instalação das dependências e aguarde o processo terminar.
 
----
+**3. Inicie o programa**
 
-<h2 align="center">⚙️ Como executar o projeto</h2>
+Depois da instalação, dê um duplo clique no arquivo **`iniciar o programa.bat`**.
 
-As instruções específicas de instalação e execução serão adicionadas após a confirmação das configurações e dependências utilizadas na implementação.
-
-**Pré-requisitos:**
-
-- Git instalado;
-- Node.js, caso utilizado na configuração do React;
-- Ambiente de desenvolvimento compatível com o projeto.
-
-**Etapas iniciais:**
-
-1. Clone o repositório.
-2. Abra a pasta do projeto em sua IDE.
-3. Instale as dependências necessárias.
-4. Configure o ambiente.
-5. Execute a aplicação conforme as instruções específicas do projeto.
+> 💡 A instalação das dependências é necessária na primeira vez. Nas próximas, basta executar o arquivo de inicialização.
 
 ---
 
-<h2 align="center">📐 Modelagem do Sistema</h2>
+## 📐 Modelagem do Sistema
 
-A modelagem do Beep Beep foi elaborada utilizando diagramas UML, representando a estrutura, os comportamentos e as interações do sistema.
+A modelagem foi elaborada com diagramas UML, representando a estrutura, os comportamentos e as interações do sistema.
 
-<h3>Diagrama de Classes</h3>
-
-Representa as entidades e seus relacionamentos, incluindo:
-
-- Usuário;
-- Endereço;
-- Passageiro;
-- Motorista;
-- Veículo;
-- Carona;
-- Parada;
-- Rota;
-- Feedback.
-
-<h3>Diagrama de Casos de Uso</h3>
-
-Representa as interações dos atores com o sistema, incluindo aluno, passageiro, motorista e administrador.
-
-<h3>Diagrama de Atividades</h3>
-
-Apresenta os fluxos de atividades do sistema, detalhando os processos de acesso, utilização por universitários, gerenciamento de viagens por motoristas, avaliação e administração.
+| Diagrama | O que representa |
+|---|---|
+| **Classes** | Entidades e relacionamentos: Usuário, Endereço, Passageiro, Motorista, Veículo, Carona, Parada, Rota e Feedback. |
+| **Casos de Uso** | Interações dos atores com o sistema: aluno, passageiro, motorista e administrador. |
+| **Atividades** | Fluxos de acesso, utilização por universitários, gerenciamento de viagens, avaliação e administração. |
 
 ---
 
-<h2 align="center">💻 Tecnologias Utilizadas</h2>
+## 💻 Tecnologias Utilizadas
 
-<p align="center">
-  Tecnologias utilizadas no desenvolvimento do Beep Beep - IF.
-</p>
-
-<h3>JavaScript</h3>
-
-Linguagem de programação utilizada no desenvolvimento das funcionalidades e regras de funcionamento da aplicação.
-
-<h3>React</h3>
-
-Biblioteca JavaScript utilizada para a construção da interface do usuário, permitindo o desenvolvimento de componentes reutilizáveis e interfaces dinâmicas.
-
-<h3>SQLite3</h3>
-
-Sistema gerenciador de banco de dados relacional utilizado para armazenar e organizar as informações da aplicação.
-
-<h3 align="center">Ferramentas de desenvolvimento</h3>
-
-- **Git:** ferramenta de controle de versão utilizada para acompanhar as alterações no código.
-- **GitHub:** plataforma utilizada para hospedagem e gerenciamento do repositório do projeto.
+| Tecnologia | Finalidade |
+|---|---|
+| **JavaScript** | Funcionalidades e regras de funcionamento da aplicação. |
+| **React** | Construção da interface com componentes reutilizáveis e dinâmicos. |
+| **SQLite3** | Banco de dados relacional para armazenar as informações. |
+| **Git** | Controle de versão do código. |
+| **GitHub** | Hospedagem e gerenciamento do repositório. |
 
 ---
 
-<h2 align="center">🤝 Pessoas Contribuidoras</h2>
-
-Esta seção é dedicada às pessoas que contribuíram para o desenvolvimento do projeto.
-
-As contribuições poderão envolver implementação, documentação, modelagem, testes e melhorias no sistema.
-
-<p align="center">
-  <strong>Conheça a equipe responsável pelo desenvolvimento do Beep Beep - IF!</strong>
-</p>
+## 🤝 Equipe de Desenvolvimento
 
 <table align="center">
   <tr>
@@ -255,11 +169,9 @@ As contribuições poderão envolver implementação, documentação, modelagem,
 
 ---
 
-<h2 align="center">📜 Licença</h2>
+## 📜 Licença
 
 A licença do projeto ainda não foi definida.
-
-As informações sobre utilização, modificação e distribuição do software serão disponibilizadas após a escolha e inclusão da licença oficial no repositório.
 
 ---
 
